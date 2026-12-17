@@ -1,0 +1,11 @@
+datasets
+soundfile
+transformers
+torch
+lancedb
+lightgbm
+scikit-learn
+pandas
+pyarrow
+matplotlib
+numpy
